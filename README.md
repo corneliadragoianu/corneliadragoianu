@@ -2,43 +2,39 @@
 
 **Salesforce Certified Marketing Cloud Engagement Developer · MarTech Specialist · Exploring AI in MarTech**
 
-I build personalized, automated customer journeys in Salesforce Marketing Cloud, with rigorous QA behind every launch. I'm now exploring how AI can make MarTech workflows more reliable and less error-prone.
+[LinkedIn](https://www.linkedin.com/in/cornelia-jude/) · [Trailblazer profile](https://www.salesforce.com/trailblazer/corneliadragoianu)
 
-### Technical expertise
+I design, build, and maintain various marketing automation solutions in Salesforce Marketing Cloud, from lead generation to personalized omnichannel journeys and engagement analytics, with rigorous QA behind every launch. I'm currently exploring how AI can make MarTech workflows more reliable and less error-prone.
 
-- **SFMC development:** AMPscript, SSJS, SQL across Data Extensions and Data Views, REST/SOAP APIs
-- **Lifecycle automation:** omnichannel journeys (email, SMS, push), segmentation, nurture programs, and lead scoring across Marketing Cloud, Marketo Engage, and HubSpot
-- **Email build & QA:** responsive, modular HTML templates, consent and subscription management, and rendering tests in Litmus and Mailgun Inspect
-- **Analytics:** SQL, Power BI, Intelligence Reports, and Litmus Analytics
+### Hands-on expertise
+
+- **SFMC development:** AMPscript, SSJS, and SQL Query Activities across Data Extensions and Data Views, plus REST/SOAP API integrations
+- **Customer lifecycle automation:** omnichannel journeys (email, SMS, and push), newsletters, webinar and event campaigns, segmentation, nurture programs, and lead scoring in Marketing Cloud, Marketo Engage, and HubSpot, with lead-to-MQL-to-SQL tracking in Salesforce CRM
+- **Email development, deliverability & QA:** responsive, modular HTML templates, consent-based subscription management, list hygiene, and cross-client rendering tests in Litmus and Mailgun Inspect
+- **Analytics:** email engagement reporting with advanced SQL, Power BI, Intelligence Reports, and Litmus Analytics
+- **Process documentation:** clear, up-to-date process and solution documentation in Confluence, so builds are easy to maintain and hand over
 
 <details>
-<summary><b>Full toolkit</b></summary>
+<summary><b>Toolkit</b></summary>
 <br>
 
 | Area | Skills & tools |
 |---|---|
-| **Salesforce Marketing Cloud** | AMPscript, SSJS, SQL, REST/SOAP APIs & Installed Packages, Email Studio & Content Builder, Journey Builder & Automation Studio, Mobile Studio (SMS & Push), CloudPages, Contact Builder & Data Extensions, Social Media Lead Capture |
-| **Marketing automation** | Marketo Engage, HubSpot, Salesforce CRM (Lead-to-MQL-to-SQL), Nurture Programs & Lead Scoring, A/B Testing, Webinars & Events |
-| **Email build** | Modular Responsive Templates, Dynamic & Personalized Content, HTML, CSS, JavaScript, Litmus & Mailgun Inspect QA |
-| **Analytics** | SQL, Power BI, Intelligence Reports, Litmus Analytics, Excel |
-| **AI** | Claude & Claude Skills, MCP & AI Connectors, Agentforce (sandbox), Copilot for Microsoft 365, Gemini |
-| **Workflow** | Git, Jira, Confluence |
+| **Salesforce Marketing Cloud** | `AMPscript` `SSJS` `SQL` `REST/SOAP APIs & Installed Packages` `Email Studio & Content Builder` `Journey Builder & Automation Studio` `Mobile Studio (SMS & Push)` `CloudPages` `Contact Builder & Data Extensions` `Social Media Lead Capture` |
+| **Marketing automation** | `Marketo Engage` `HubSpot` `Salesforce CRM (Lead-to-MQL-to-SQL)` `Nurture Programs & Lead Scoring` `A/B Testing` `Webinars & Events` |
+| **Email build** | `Modular Responsive Templates` `Dynamic & Personalized Content` `HTML` `CSS` `JavaScript` `Litmus & Mailgun Inspect QA` |
+| **Analytics** | `SQL` `Power BI` `Intelligence Reports` `Litmus Analytics` `Excel` |
+| **AI lab** | `Claude & Claude Skills` `MCP & AI Connectors` `Agentforce (sandbox)` `Copilot for Microsoft 365` `Gemini` |
+| **Workflow** | `Git` `Jira` `Confluence` |
 
 </details>
 
-### AI × MarTech Lab
+### Independent AI R&D (non-production)
 
-Independent, non-production experiments:
-
-- **SFMC via MCP:** connecting Claude to a Marketing Cloud sandbox through the Model Context Protocol to build email templates, data extensions, and journeys from natural-language requirements
-- **AI-assisted prototyping:** prototyping REST/SOAP API patterns for custom SFMC solutions with Claude
+- **SFMC via MCP:** integrating Claude with a Marketing Cloud sandbox through the Model Context Protocol to build email templates, data extensions, and journey configurations from natural-language requirements
+- **AI-assisted prototyping:** using Claude to prototype REST/SOAP API patterns for custom SFMC solutions
 - **Agentforce:** building agents in Trailhead playgrounds
-- **Claude workflows:** connecting business apps through Claude connectors, and designing custom Skills that I keep improving
-
-<!--
-### Featured projects
-Add 2–3 repositories here once they are ready, e.g. SFMC code snippets, SQL segmentation examples, an MCP prototype.
--->
+- **Claude workflows:** orchestrating tasks across business apps through Claude connectors, and designing custom Skills that I iterate on to improve output quality
 
 ### Certifications
 
@@ -67,14 +63,20 @@ Add 2–3 repositories here once they are ready, e.g. SFMC code snippets, SQL se
   </tbody>
 </table>
 
-### Beyond the code
+### How I work with people
 
-Colleagues describe me as detail-oriented, proactive, and approachable. I often spot issues before they affect the business, and I enjoy onboarding and mentoring new team members.
+Drawn from colleague recommendations:
 
-### Currently exploring
+- **Detail-oriented, with high standards:** meticulous and highly organized, always aiming to deliver high-quality results
+- **Proactive and reliable:** takes ownership and often spots issues before they affect the business
+- **Approachable team player:** a clear communicator and the go-to person for advice across international teams
+- **Supportive mentor:** onboards newcomers with care and patience
 
-Growing toward owning marketing automation and operations end to end: reliable processes, QA gates before every launch, responsible use of AI agents with human review, and the shift toward agentic marketing in Marketing Cloud Next.
+### What I'm interested in
 
-### Connect
+Growing from campaign execution toward owning marketing automation and operations end to end, combining hands-on technical architecture with reliable processes, clear governance, and measurable lifecycle results.
 
-[LinkedIn](https://www.linkedin.com/in/cornelia-jude/) · [Trailblazer profile](https://www.salesforce.com/trailblazer/corneliadragoianu) · Agentblazer Champion 2025
+- **Operations & stewardship:** dependable delivery through agreed SLAs, QA gates before every launch, and quick triage when something breaks
+- **AI in marketing operations:** bringing AI agents and automation into everyday operations work responsibly, with human review and clear guardrails
+- **Salesforce ecosystem:** advancing my hands-on expertise in Salesforce Core, Agentforce, and the shift toward agentic marketing in Marketing Cloud Next
+- **CRM & lifecycle alignment:** data models, field governance, and lead-to-customer handoffs across marketing and sales
